@@ -1,7 +1,7 @@
 ﻿{
-  "version": "2.0.6",
-  "package": "https://github.com/aramserri/bapp-update/releases/download/v2.0.6/ChequeAutomationApp-v2.0.6.zip",
-  "sha256": "9EF2566BA5C9DCE2A6C545F1AEBBB8E0A9B03AE264C4677DADE9AF6BBC56B113",
+  "version": "3.0.0",
+  "package": "https://github.com/aramserri/bapp-update/releases/download/v3.0.0/ChequeAutomationApp-v3.0.0.zip",
+  "sha256": "CE6AE3BEA2FB2E0428F7165657BC56306581289CB3812B8DA1028EE5041DC1B9",
   "notes": "Update release",
-  "tag": "v2.0.6"
+  "tag": "v3.0.0"
 }
